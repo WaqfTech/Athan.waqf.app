@@ -209,9 +209,8 @@ aube run deploy
 ## License
 
 هذا العمل هو وَقْفٌ لله تعالى تحت شروط رُخصة وَقْف الرَّقْمِيَّة العامَّة - الإصدار الأول.
-المُستوى الأساسي: وَقْفٌ خَيْرِيٌّ مُلْزِمٌ بِالإِسْنَادِ (Waqf-DPL-Khayri-Mulzim Draft 1.0).
-المراجعة المرجعية: https://waqftech.org/license/drafts/draft-2026-08-31
-SHA-256: 00b0de3122d71c1f365e08525099e2fa1174e2dd6a7ed7de5ffbdf3a87cc1a95
+المُستوى المُطبَّق: وَقْفٌ خَيْرِيٌّ مُلْزِمٌ بِالإِسْنَادِ (WaqfDPL-Khayri-Mulzim 1.0).
+النص المرجعي: https://waqftech.org/license/1.0
 
-See the [LICENSE.md](LICENSE.md) file for the full license text,
-or the [WaqfDPL repository](https://github.com/WaqfTech/waqf-license-draft) for details.
+See [LICENSE.md](LICENSE.md) for the full Arabic license text,
+or the [Waqf-license repository](https://github.com/WaqfTech/Waqf-license) for all levels and translations.
