@@ -2,7 +2,7 @@
   "name": "athan-waqf-app",
   "private": true,
   "version": "0.1.0",
-  "license": "SEE LICENSE IN LICENSE.md",
+  "license": "LicenseRef-WaqfDPL-Khayri-Mulzim-1.0",
   "type": "module",
   "scripts": {
     "dev": "vite",
